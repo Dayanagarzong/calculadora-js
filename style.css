@@ -1,0 +1,41 @@
+main {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#calculadora {
+    display: flex;
+    justify-content: center;
+}
+
+#formulario {
+    width: 300px;
+    padding: 20px 30px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset,
+                rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.botones {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    width: 120px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
